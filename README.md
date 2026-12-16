@@ -79,3 +79,7 @@ waiting or need you. It doesn't store the text of your emails. Your agent does
 read your mail, so its provider's privacy terms apply.
 
 To change the priorities or limits, edit `SKILL.md`.
+
+## Licence
+
+[MIT](LICENSE)
